@@ -4,13 +4,11 @@ A vendor-neutral, jurisdiction-neutral technical standard for assessing the auth
 
 **Read the standard:** https://www.vevs.org/standard
 
-| | |
-|---|---|
-| Current version | 1.0.1 (stable baseline) |
-| Published | 2026-02-11 |
-| Revised | 2026-12-03 (administrative; content identical to 1.0) |
-| Publisher | VEVS Standards Inc. |
-| PDF SHA-256 | `b5e8cd048fa3b88bfdaed8d100f1b0acdac871e2418c97d389a07f9d62592b5c` |
+- **Current version:** 1.0.1 (stable baseline)
+- **Published:** 2026-02-11
+- **Revised:** 2026-12-03 (administrative; content identical to 1.0)
+- **Publisher:** VEVS Standards Inc.
+- **PDF SHA-256:** `b5e8cd048fa3b88bfdaed8d100f1b0acdac871e2418c97d389a07f9d62592b5c`
 
 The authoritative copy is the PDF published at vevs.org. Check the hash above against any copy you receive.
 
