@@ -17,6 +17,7 @@ The canonical source for the Visual Evidence Verification Standard (VEVS) is **h
 - **Publication Date:** 2026-02-11
 - **Revised:** 2026-12-03 (administrative; content identical to VEVS v1.0)
 - **Publisher:** VEVS Standards Inc.
+- **DOI:** [10.5281/zenodo.25074213](https://doi.org/10.5281/zenodo.25074213)
 - **SHA-256:** `b5e8cd048fa3b88bfdaed8d100f1b0acdac871e2418c97d389a07f9d62592b5c`
 
 ## Scope
@@ -45,7 +46,7 @@ Accepted errata are listed in [ERRATA.md](ERRATA.md).
 
 When referencing the standard document, use a clear citation that includes the version identifier and publication date.
 
-> Visual Evidence Verification Standard (VEVS) v1.0.1, published 2026-02-11, available at https://vevs.org
+> Visual Evidence Verification Standard (VEVS) v1.0.1, published 2026-02-11, available at https://vevs.org. https://doi.org/10.5281/zenodo.25074213
 
 References to VEVS must not imply certification, approval, endorsement, or legal authority.
 
