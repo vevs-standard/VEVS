@@ -28,13 +28,13 @@ VEVS defines methodology and reporting structure only. It does not certify imple
 
 VEVS functions solely as a technical standard defining verification methodology. It is not a legal authority, certifying body, enforcement mechanism, or adjudicator. Adoption, implementation, and interpretation of VEVS remain voluntary and are the responsibility of the implementing or relying party.
 
-[Scope & Boundaries](https://vevs.org/scope)
+[Scope & Boundaries](https://vevs.org/scope) · [Related Work](https://vevs.org/related-work)
 
 ## Versioning
 
 This version is designated as a stable baseline. Future revisions are intended to be additive or clarifying in nature rather than redefining the technical meaning of requirements or outputs established under this version.
 
-[Versioning](https://vevs.org/versioning)
+[Versioning](https://vevs.org/versioning) · [Governance](https://vevs.org/governance)
 
 ## Corrections and Errata
 
