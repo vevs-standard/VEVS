@@ -1,7 +1,5 @@
 # Errata
 
-Accepted corrections to published versions of VEVS.
+No errata have been published for VEVS v1.0.1.
 
-## Version 1.0.1
-
-No errata have been published.
+Comments, questions and error reports are welcome at contact@vevs.org and will be considered for the next revision.
